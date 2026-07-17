@@ -1,0 +1,15 @@
+{
+  "name": "smash-signaling",
+  "version": "1.0.0",
+  "description": "WebRTC-Signaling-Server für SuperSmash: Cyber Duel — bringt zwei Spieler über einen 4-stelligen Raum-Code zusammen und leitet den WebRTC-Handshake weiter.",
+  "main": "signaling_server.js",
+  "scripts": {
+    "start": "node signaling_server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
